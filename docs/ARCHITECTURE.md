@@ -7,7 +7,7 @@
 
 ## 2. 课件完成与入库结算链路
 微伴平台课件由独立播放器域（`mcwk.mycourse.cn`）承载：
-- **微伴列表页** (`weiban.mycourse.cn/#/course`) $\xrightarrow{navToDetail}$ 打开 `mcwk.mycourse.cn/course/{courseCode}/index.html`。
+- **微伴列表页** (`weiban.mycourse.cn/#/course`) $\xrightarrow{navToDetail}$ 打开 `mcwk.mycourse.cn/course/{courseCode}/{courseCode}.html`（早期版本入口为 `index.html`，后改为以课程代码命名的页面，见 Issue #1）。
 - **课件学习与微测验**：
   - 视频类：监听 HTML5 Video 的播放与时长。
   - 交互类：触发页面翻页与课后微测验 `saveExamQuestion`。
